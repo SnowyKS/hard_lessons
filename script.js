@@ -6,8 +6,7 @@ let product = 1;
 
 // 2
 for (let i = 0; i < numStr.length; i++) {
-    digit = parseInt(numStr[i]);
-    product *= digit;
+    product  *= parseInt(numStr[i]);
 }
 
 console.log(`Произведение числа 266219 = ${product}`)
